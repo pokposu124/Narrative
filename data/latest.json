@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T15:44:01.241Z",
+  "timestamp": "2026-12-06T09:41:18.769Z",
   "themes": [
     {
       "id": "ai-infra",
@@ -31,8 +31,8 @@
           "avgVolume20d": 368425520,
           "relativeVolume": 0.9091557311230775,
           "marketCap": 3351845011456,
-          "newsCount48h": 247,
-          "newsPrev48h": 247
+          "newsCount48h": 249,
+          "newsPrev48h": 244
         },
         {
           "ticker": "AMD",
@@ -43,8 +43,8 @@
           "avgVolume20d": 38890970,
           "relativeVolume": 0.885284218933084,
           "marketCap": 746666328064,
-          "newsCount48h": 105,
-          "newsPrev48h": 152
+          "newsCount48h": 78,
+          "newsPrev48h": 153
         },
         {
           "ticker": "AVGO",
@@ -55,8 +55,8 @@
           "avgVolume20d": 30845200,
           "relativeVolume": 0.8801489372738708,
           "marketCap": 1514099965952,
-          "newsCount48h": 94,
-          "newsPrev48h": 140
+          "newsCount48h": 64,
+          "newsPrev48h": 135
         },
         {
           "ticker": "MU",
@@ -67,7 +67,7 @@
           "avgVolume20d": 41126230,
           "relativeVolume": 0.8636151672545721,
           "marketCap": 825188024320,
-          "newsCount48h": 115,
+          "newsCount48h": 69,
           "newsPrev48h": 152
         },
         {
@@ -79,8 +79,8 @@
           "avgVolume20d": 37292670,
           "relativeVolume": 0.7286176613259389,
           "marketCap": 16170848256,
-          "newsCount48h": 32,
-          "newsPrev48h": 41
+          "newsCount48h": 20,
+          "newsPrev48h": 37
         },
         {
           "ticker": "VRT",
@@ -91,8 +91,8 @@
           "avgVolume20d": 6637220,
           "relativeVolume": 0.9005119613332088,
           "marketCap": 73754468352,
-          "newsCount48h": 23,
-          "newsPrev48h": 41
+          "newsCount48h": 17,
+          "newsPrev48h": 40
         },
         {
           "ticker": "DELL",
@@ -103,8 +103,8 @@
           "avgVolume20d": 12888190,
           "relativeVolume": 0.5291454424554572,
           "marketCap": 225821622272,
-          "newsCount48h": 50,
-          "newsPrev48h": 42
+          "newsCount48h": 31,
+          "newsPrev48h": 61
         }
       ],
       "headlines": [],
@@ -127,6 +127,122 @@
           "label": "NVDA 영업이익률",
           "ticker": "NVDA",
           "value": 0.66082,
+          "format": "financial_pct",
+          "period": "TTM"
+        }
+      ]
+    },
+    {
+      "id": "nuclear-uranium",
+      "name": "원자력/우라늄",
+      "description": "AI 데이터센터 전력 수요 + 탈탄소 정책으로 재조명받는 원자력. SMR, 우라늄 채굴, 유틸리티.",
+      "tickers": [
+        "CCJ",
+        "LEU",
+        "SMR",
+        "OKLO",
+        "VST",
+        "CEG"
+      ],
+      "newsScore": 75,
+      "volumeScore": 50,
+      "priceScore": 33.3,
+      "totalScore": 55.8,
+      "prevTotalScore": 52.5,
+      "scoreDelta": 3.3,
+      "deltaDirection": "▲",
+      "tickerData": [
+        {
+          "ticker": "CCJ",
+          "price": 66.05,
+          "change1d": -2.967533421477885,
+          "change5d": 3.2515269522638683,
+          "volume": 4300705,
+          "avgVolume20d": 3965390,
+          "relativeVolume": 1.084560408938339,
+          "marketCap": 28766955520,
+          "newsCount48h": 5,
+          "newsPrev48h": 5
+        },
+        {
+          "ticker": "LEU",
+          "price": 83.5,
+          "change1d": -8.201407211961294,
+          "change5d": -2.2591598949799514,
+          "volume": 637688,
+          "avgVolume20d": 740510,
+          "relativeVolume": 0.8611470473052356,
+          "marketCap": 1721640576,
+          "newsCount48h": 4,
+          "newsPrev48h": 5
+        },
+        {
+          "ticker": "SMR",
+          "price": 3.56,
+          "change1d": -8.95140664961637,
+          "change5d": 2.2988483697581654,
+          "volume": 39944259,
+          "avgVolume20d": 29659010,
+          "relativeVolume": 1.3467832877766317,
+          "marketCap": 1461622912,
+          "newsCount48h": 7,
+          "newsPrev48h": 8
+        },
+        {
+          "ticker": "OKLO",
+          "price": 19.76,
+          "change1d": -13.028169014084495,
+          "change5d": -5.227818381992068,
+          "volume": 9117787,
+          "avgVolume20d": 8547870,
+          "relativeVolume": 1.0666735689709834,
+          "marketCap": 3858922496,
+          "newsCount48h": 13,
+          "newsPrev48h": 14
+        },
+        {
+          "ticker": "VST",
+          "price": 129.05,
+          "change1d": -3.492372120849527,
+          "change5d": 5.21810146453893,
+          "volume": 3279292,
+          "avgVolume20d": 4544660,
+          "relativeVolume": 0.7215703705007636,
+          "marketCap": 43798884352,
+          "newsCount48h": 8,
+          "newsPrev48h": 20
+        },
+        {
+          "ticker": "CEG",
+          "price": 248.05,
+          "change1d": -5.863377609108155,
+          "change5d": 4.178915032835555,
+          "volume": 2963041,
+          "avgVolume20d": 3783190,
+          "relativeVolume": 0.7832123155326589,
+          "marketCap": 87216488448,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        }
+      ],
+      "headlines": [],
+      "customKpis": [
+        {
+          "label": "우라늄 ETF (URA) 가격",
+          "ticker": "URA",
+          "value": 30.13,
+          "format": "price_usd"
+        },
+        {
+          "label": "URA 1일 변동",
+          "ticker": "URA",
+          "value": -3.707254713966124,
+          "format": "change_pct"
+        },
+        {
+          "label": "CCJ 매출 성장 YoY",
+          "ticker": "CCJ",
+          "value": 0.007,
           "format": "financial_pct",
           "period": "TTM"
         }
@@ -328,122 +444,6 @@
       ]
     },
     {
-      "id": "nuclear-uranium",
-      "name": "원자력/우라늄",
-      "description": "AI 데이터센터 전력 수요 + 탈탄소 정책으로 재조명받는 원자력. SMR, 우라늄 채굴, 유틸리티.",
-      "tickers": [
-        "CCJ",
-        "LEU",
-        "SMR",
-        "OKLO",
-        "VST",
-        "CEG"
-      ],
-      "newsScore": 66.7,
-      "volumeScore": 50,
-      "priceScore": 33.3,
-      "totalScore": 52.5,
-      "prevTotalScore": 52.5,
-      "scoreDelta": 0,
-      "deltaDirection": "–",
-      "tickerData": [
-        {
-          "ticker": "CCJ",
-          "price": 66.05,
-          "change1d": -2.967533421477885,
-          "change5d": 3.2515269522638683,
-          "volume": 4300705,
-          "avgVolume20d": 3965390,
-          "relativeVolume": 1.084560408938339,
-          "marketCap": 28766955520,
-          "newsCount48h": 4,
-          "newsPrev48h": 5
-        },
-        {
-          "ticker": "LEU",
-          "price": 83.5,
-          "change1d": -8.201407211961294,
-          "change5d": -2.2591598949799514,
-          "volume": 637688,
-          "avgVolume20d": 740510,
-          "relativeVolume": 0.8611470473052356,
-          "marketCap": 1721640576,
-          "newsCount48h": 2,
-          "newsPrev48h": 3
-        },
-        {
-          "ticker": "SMR",
-          "price": 3.56,
-          "change1d": -8.95140664961637,
-          "change5d": 2.2988483697581654,
-          "volume": 39944259,
-          "avgVolume20d": 29659010,
-          "relativeVolume": 1.3467832877766317,
-          "marketCap": 1461622912,
-          "newsCount48h": 6,
-          "newsPrev48h": 6
-        },
-        {
-          "ticker": "OKLO",
-          "price": 19.76,
-          "change1d": -13.028169014084495,
-          "change5d": -5.227818381992068,
-          "volume": 9117787,
-          "avgVolume20d": 8547870,
-          "relativeVolume": 1.0666735689709834,
-          "marketCap": 3858922496,
-          "newsCount48h": 12,
-          "newsPrev48h": 11
-        },
-        {
-          "ticker": "VST",
-          "price": 129.05,
-          "change1d": -3.492372120849527,
-          "change5d": 5.21810146453893,
-          "volume": 3279292,
-          "avgVolume20d": 4544660,
-          "relativeVolume": 0.7215703705007636,
-          "marketCap": 43798884352,
-          "newsCount48h": 13,
-          "newsPrev48h": 20
-        },
-        {
-          "ticker": "CEG",
-          "price": 248.05,
-          "change1d": -5.863377609108155,
-          "change5d": 4.178915032835555,
-          "volume": 2963041,
-          "avgVolume20d": 3783190,
-          "relativeVolume": 0.7832123155326589,
-          "marketCap": 87216488448,
-          "newsCount48h": 0,
-          "newsPrev48h": 0
-        }
-      ],
-      "headlines": [],
-      "customKpis": [
-        {
-          "label": "우라늄 ETF (URA) 가격",
-          "ticker": "URA",
-          "value": 30.13,
-          "format": "price_usd"
-        },
-        {
-          "label": "URA 1일 변동",
-          "ticker": "URA",
-          "value": -3.707254713966124,
-          "format": "change_pct"
-        },
-        {
-          "label": "CCJ 매출 성장 YoY",
-          "ticker": "CCJ",
-          "value": 0.007,
-          "format": "financial_pct",
-          "period": "TTM"
-        }
-      ]
-    },
-    {
       "id": "inflation-rates",
       "name": "인플레이션/금리",
       "description": "연준 통화정책, 국채 금리 변동, 은행주 수익성. 금·채권·금융주 복합 내러티브.",
@@ -472,7 +472,7 @@
           "relativeVolume": 0.8552089296689683,
           "marketCap": 0,
           "newsCount48h": 2,
-          "newsPrev48h": 6
+          "newsPrev48h": 3
         },
         {
           "ticker": "GLD",
@@ -483,8 +483,8 @@
           "avgVolume20d": 12344990,
           "relativeVolume": 1.0424273328694476,
           "marketCap": 0,
-          "newsCount48h": 7,
-          "newsPrev48h": 6
+          "newsCount48h": 4,
+          "newsPrev48h": 7
         },
         {
           "ticker": "XLF",
@@ -495,8 +495,8 @@
           "avgVolume20d": 40647340,
           "relativeVolume": 0.8649607329778529,
           "marketCap": 0,
-          "newsCount48h": 10,
-          "newsPrev48h": 17
+          "newsCount48h": 4,
+          "newsPrev48h": 15
         },
         {
           "ticker": "JPM",
@@ -507,8 +507,8 @@
           "avgVolume20d": 7268980,
           "relativeVolume": 0.8306265803455231,
           "marketCap": 844085526528,
-          "newsCount48h": 35,
-          "newsPrev48h": 69
+          "newsCount48h": 19,
+          "newsPrev48h": 60
         },
         {
           "ticker": "KRE",
@@ -546,148 +546,6 @@
       ]
     },
     {
-      "id": "geopolitics-hormuz",
-      "name": "호르무즈/지정학 리스크",
-      "description": "중동 긴장, 원유 공급 차질 우려, 방산 수요 증가. 에너지 가격 상승 시 수혜 섹터.",
-      "tickers": [
-        "XOM",
-        "CVX",
-        "OXY",
-        "LMT",
-        "RTX",
-        "NOC",
-        "FRO",
-        "STNG"
-      ],
-      "newsScore": 75,
-      "volumeScore": 16.7,
-      "priceScore": 50,
-      "totalScore": 48.3,
-      "prevTotalScore": 51.3,
-      "scoreDelta": -3,
-      "deltaDirection": "▼",
-      "tickerData": [
-        {
-          "ticker": "XOM",
-          "price": 162.3,
-          "change1d": 0.5763153002416848,
-          "change5d": 1.3235175882843588,
-          "volume": 10930444,
-          "avgVolume20d": 14731120,
-          "relativeVolume": 0.7419968067601106,
-          "marketCap": 662057844736,
-          "newsCount48h": 22,
-          "newsPrev48h": 38
-        },
-        {
-          "ticker": "CVX",
-          "price": 212.31,
-          "change1d": -0.00941930014600397,
-          "change5d": -0.06589757197433363,
-          "volume": 5242021,
-          "avgVolume20d": 8110400,
-          "relativeVolume": 0.6463332264746499,
-          "marketCap": 414270652416,
-          "newsCount48h": 39,
-          "newsPrev48h": 50
-        },
-        {
-          "ticker": "OXY",
-          "price": 54.56,
-          "change1d": -0.7999999999999958,
-          "change5d": 0.7199616347214222,
-          "volume": 7688912,
-          "avgVolume20d": 8423630,
-          "relativeVolume": 0.9127789325979417,
-          "marketCap": 54554255360,
-          "newsCount48h": 8,
-          "newsPrev48h": 11
-        },
-        {
-          "ticker": "LMT",
-          "price": 627.11,
-          "change1d": 1.4281555282396392,
-          "change5d": 3.5039909384130015,
-          "volume": 825449,
-          "avgVolume20d": 1304690,
-          "relativeVolume": 0.6326782607362669,
-          "marketCap": 144865312768,
-          "newsCount48h": 35,
-          "newsPrev48h": 33
-        },
-        {
-          "ticker": "RTX",
-          "price": 206.26,
-          "change1d": 0.37471409800962663,
-          "change5d": 3.9197898764451664,
-          "volume": 3778075,
-          "avgVolume20d": 4080520,
-          "relativeVolume": 0.9258807700979287,
-          "marketCap": 278335586304,
-          "newsCount48h": 16,
-          "newsPrev48h": 28
-        },
-        {
-          "ticker": "NOC",
-          "price": 586.8,
-          "change1d": 0.1997848470877447,
-          "change5d": 4.511375213552943,
-          "volume": 578733,
-          "avgVolume20d": 711050,
-          "relativeVolume": 0.8139132269179382,
-          "marketCap": 83363446784,
-          "newsCount48h": 13,
-          "newsPrev48h": 15
-        },
-        {
-          "ticker": "FRO",
-          "price": 48.32,
-          "change1d": 3.0277185501066133,
-          "change5d": 1.3848087484791436,
-          "volume": 2558916,
-          "avgVolume20d": 3001370,
-          "relativeVolume": 0.8525826539213759,
-          "marketCap": 10757138432,
-          "newsCount48h": 2,
-          "newsPrev48h": 2
-        },
-        {
-          "ticker": "STNG",
-          "price": 78.02,
-          "change1d": 1.2983640612827838,
-          "change5d": -2.316271491044608,
-          "volume": 859685,
-          "avgVolume20d": 608710,
-          "relativeVolume": 1.4123063527788273,
-          "marketCap": 3985171968,
-          "newsCount48h": 2,
-          "newsPrev48h": 3
-        }
-      ],
-      "headlines": [],
-      "customKpis": [
-        {
-          "label": "WTI 원유 현재가 ($/bbl)",
-          "ticker": "CL=F",
-          "value": 83.15,
-          "format": "price_usd"
-        },
-        {
-          "label": "WTI 1일 변동",
-          "ticker": "CL=F",
-          "value": -1.434329065908006,
-          "format": "change_pct"
-        },
-        {
-          "label": "LMT 영업이익률",
-          "ticker": "LMT",
-          "value": 0.108260006,
-          "format": "financial_pct",
-          "period": "TTM"
-        }
-      ]
-    },
-    {
       "id": "ai-software",
       "name": "AI 소프트웨어",
       "description": "AI 모델 개발 및 기업용 AI 솔루션. 클라우드 AI 서비스, 에이전트형 AI, 데이터 분석 플랫폼.",
@@ -702,9 +560,9 @@
       "volumeScore": 25,
       "priceScore": 16.7,
       "totalScore": 46.2,
-      "prevTotalScore": 49.1,
-      "scoreDelta": -2.9,
-      "deltaDirection": "▼",
+      "prevTotalScore": 46.2,
+      "scoreDelta": 0,
+      "deltaDirection": "–",
       "tickerData": [
         {
           "ticker": "MSFT",
@@ -715,7 +573,7 @@
           "avgVolume20d": 28601750,
           "relativeVolume": 0.976024089435087,
           "marketCap": 3341787594752,
-          "newsCount48h": 241,
+          "newsCount48h": 145,
           "newsPrev48h": 249
         },
         {
@@ -727,8 +585,8 @@
           "avgVolume20d": 40513240,
           "relativeVolume": 0.7031682482072528,
           "marketCap": 3508584841216,
-          "newsCount48h": 243,
-          "newsPrev48h": 245
+          "newsCount48h": 135,
+          "newsPrev48h": 246
         },
         {
           "ticker": "PLTR",
@@ -739,8 +597,8 @@
           "avgVolume20d": 23163470,
           "relativeVolume": 0.63100481059185,
           "marketCap": 428697812992,
-          "newsCount48h": 38,
-          "newsPrev48h": 78
+          "newsCount48h": 23,
+          "newsPrev48h": 55
         },
         {
           "ticker": "NOW",
@@ -751,8 +609,8 @@
           "avgVolume20d": 17048820,
           "relativeVolume": 0.9978269463810399,
           "marketCap": 87662469120,
-          "newsCount48h": 19,
-          "newsPrev48h": 32
+          "newsCount48h": 10,
+          "newsPrev48h": 24
         },
         {
           "ticker": "CRM",
@@ -763,8 +621,8 @@
           "avgVolume20d": 10225440,
           "relativeVolume": 1.070191600557042,
           "marketCap": 143463071744,
-          "newsCount48h": 141,
-          "newsPrev48h": 195
+          "newsCount48h": 39,
+          "newsPrev48h": 191
         }
       ],
       "headlines": [],
@@ -787,6 +645,148 @@
           "label": "GOOGL 매출 성장 YoY",
           "ticker": "GOOGL",
           "value": 0.247,
+          "format": "financial_pct",
+          "period": "TTM"
+        }
+      ]
+    },
+    {
+      "id": "geopolitics-hormuz",
+      "name": "호르무즈/지정학 리스크",
+      "description": "중동 긴장, 원유 공급 차질 우려, 방산 수요 증가. 에너지 가격 상승 시 수혜 섹터.",
+      "tickers": [
+        "XOM",
+        "CVX",
+        "OXY",
+        "LMT",
+        "RTX",
+        "NOC",
+        "FRO",
+        "STNG"
+      ],
+      "newsScore": 66.7,
+      "volumeScore": 16.7,
+      "priceScore": 50,
+      "totalScore": 45,
+      "prevTotalScore": 48.3,
+      "scoreDelta": -3.3,
+      "deltaDirection": "▼",
+      "tickerData": [
+        {
+          "ticker": "XOM",
+          "price": 162.3,
+          "change1d": 0.5763153002416848,
+          "change5d": 1.3235175882843588,
+          "volume": 10930444,
+          "avgVolume20d": 14731120,
+          "relativeVolume": 0.7419968067601106,
+          "marketCap": 662057844736,
+          "newsCount48h": 11,
+          "newsPrev48h": 33
+        },
+        {
+          "ticker": "CVX",
+          "price": 212.31,
+          "change1d": -0.00941930014600397,
+          "change5d": -0.06589757197433363,
+          "volume": 5242021,
+          "avgVolume20d": 8110400,
+          "relativeVolume": 0.6463332264746499,
+          "marketCap": 414270652416,
+          "newsCount48h": 18,
+          "newsPrev48h": 50
+        },
+        {
+          "ticker": "OXY",
+          "price": 54.56,
+          "change1d": -0.7999999999999958,
+          "change5d": 0.7199616347214222,
+          "volume": 7688912,
+          "avgVolume20d": 8423630,
+          "relativeVolume": 0.9127789325979417,
+          "marketCap": 54554255360,
+          "newsCount48h": 4,
+          "newsPrev48h": 12
+        },
+        {
+          "ticker": "LMT",
+          "price": 627.11,
+          "change1d": 1.4281555282396392,
+          "change5d": 3.5039909384130015,
+          "volume": 825449,
+          "avgVolume20d": 1304690,
+          "relativeVolume": 0.6326782607362669,
+          "marketCap": 144865312768,
+          "newsCount48h": 23,
+          "newsPrev48h": 42
+        },
+        {
+          "ticker": "RTX",
+          "price": 206.26,
+          "change1d": 0.37471409800962663,
+          "change5d": 3.9197898764451664,
+          "volume": 3778075,
+          "avgVolume20d": 4080520,
+          "relativeVolume": 0.9258807700979287,
+          "marketCap": 278335586304,
+          "newsCount48h": 5,
+          "newsPrev48h": 24
+        },
+        {
+          "ticker": "NOC",
+          "price": 586.8,
+          "change1d": 0.1997848470877447,
+          "change5d": 4.511375213552943,
+          "volume": 578733,
+          "avgVolume20d": 711050,
+          "relativeVolume": 0.8139132269179382,
+          "marketCap": 83363446784,
+          "newsCount48h": 8,
+          "newsPrev48h": 14
+        },
+        {
+          "ticker": "FRO",
+          "price": 48.32,
+          "change1d": 3.0277185501066133,
+          "change5d": 1.3848087484791436,
+          "volume": 2558916,
+          "avgVolume20d": 3001370,
+          "relativeVolume": 0.8525826539213759,
+          "marketCap": 10757138432,
+          "newsCount48h": 2,
+          "newsPrev48h": 2
+        },
+        {
+          "ticker": "STNG",
+          "price": 78.02,
+          "change1d": 1.2983640612827838,
+          "change5d": -2.316271491044608,
+          "volume": 859685,
+          "avgVolume20d": 608710,
+          "relativeVolume": 1.4123063527788273,
+          "marketCap": 3985171968,
+          "newsCount48h": 1,
+          "newsPrev48h": 4
+        }
+      ],
+      "headlines": [],
+      "customKpis": [
+        {
+          "label": "WTI 원유 현재가 ($/bbl)",
+          "ticker": "CL=F",
+          "value": 83.15,
+          "format": "price_usd"
+        },
+        {
+          "label": "WTI 1일 변동",
+          "ticker": "CL=F",
+          "value": -1.434329065908006,
+          "format": "change_pct"
+        },
+        {
+          "label": "LMT 영업이익률",
+          "ticker": "LMT",
+          "value": 0.108260006,
           "format": "financial_pct",
           "period": "TTM"
         }
@@ -967,19 +967,19 @@
         {
           "label": "비트코인 현재가 (USD)",
           "ticker": "BTC-USD",
-          "value": 42652.56,
+          "value": 44239.98,
           "format": "price_usd"
         },
         {
           "label": "BTC 1일 변동",
           "ticker": "BTC-USD",
-          "value": -6.091778823194765,
+          "value": 2.8366326380467473,
           "format": "change_pct"
         },
         {
           "label": "이더리움 현재가 (USD)",
           "ticker": "ETH-USD",
-          "value": 1300.95,
+          "value": 1401.4,
           "format": "price_usd"
         }
       ]
@@ -998,9 +998,9 @@
       "volumeScore": 33.3,
       "priceScore": 58.3,
       "totalScore": 28.2,
-      "prevTotalScore": 22.4,
-      "scoreDelta": 5.8,
-      "deltaDirection": "▲",
+      "prevTotalScore": 28.2,
+      "scoreDelta": 0,
+      "deltaDirection": "–",
       "tickerData": [
         {
           "ticker": "LLY",
@@ -1237,6 +1237,27 @@
       ],
       "headlines": [
         {
+          "ticker": "PDD",
+          "headline": "Billionaire Duan Yongping’s H&H International Has 78% of Its $17.2 Billion Stock Portfolio in 3 Stocks, Led by Apple",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=b20130f3879f7c4fd860a939719670a98b8e9b71ceac7055e06889c9499291e7",
+          "datetime": 1796500892
+        },
+        {
+          "ticker": "BABA",
+          "headline": "Alibaba's Qwen4-35B-A3B Is the Cheapest Model on the DualEntry Accounting AI Benchmark, Matching Claude Sonnet 5.5 at 1/167th of the Cost",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=06e75699decaae666f6e4ff7d0b3d77918af07de480a4d7203bd187c9d5a014e",
+          "datetime": 1796485500
+        },
+        {
+          "ticker": "BABA",
+          "headline": "Alibaba vs. MercadoLibre: Which International Stock Is a Better Buy for 2027?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=d04ac652000abda83d17ed150b4a70bd134d28af8bea08d15fc6e51fd7501655",
+          "datetime": 1796484781
+        },
+        {
           "ticker": "BABA",
           "headline": "Alibaba (BABA) Stock Sees Fair Value Cut As Analysts Weigh AI Cloud And Export Rules",
           "source": "Yahoo",
@@ -1307,20 +1328,6 @@
           "datetime": 1796385922
         },
         {
-          "ticker": "BABA",
-          "headline": "Alibaba Group Holding Limited Submitted its Monthly Return for November 2026",
-          "source": "Fintel",
-          "url": "https://finnhub.io/api/news?id=7b1322136353aec3d873f8336769ce450c1ec2f3da211c9f87d8d20674ae8afd",
-          "datetime": 1796382540
-        },
-        {
-          "ticker": "BABA",
-          "headline": "Alibaba Stock Is Still Near a 52-Week Low. Here's Why I'd Buy Before the End of This Year.",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=4813c33e4791524e956407a95334bc28c539990297cb038ee5a9dbbe2a6ff6dc",
-          "datetime": 1796380502
-        },
-        {
           "ticker": "PDD",
           "headline": "Is PDD Holdings (PDD) Still Trading At A Discount On Its Q3 2026 Earnings?",
           "source": "Yahoo",
@@ -1347,20 +1354,6 @@
           "source": "Benzinga",
           "url": "https://finnhub.io/api/news?id=4308859cdf319adf3732e66132f0e4a57701e0baa780d04a19101db95d587050",
           "datetime": 1796273907
-        },
-        {
-          "ticker": "PDD",
-          "headline": "Billionaire Zhang Lei’s HHLR Grew Its PDD Holdings Stake From 500,000 Shares to 4.45 Million",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=714e232122788c23758f18e1cd460b876bf05591abf5fb5f6435e49e2286b195",
-          "datetime": 1796244701
-        },
-        {
-          "ticker": "JD",
-          "headline": "Dogness Products Rank No. 1 on Tmall and JD.com in Pet Collar and Leash Rankings During 2026 Double 11 Shopping Festival",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=4e2f044f75d8810b7c5177b0885eef92c00d06fef78e7662183aa1ad0babb104",
-          "datetime": 1796219820
         }
       ],
       "customKpis": [
