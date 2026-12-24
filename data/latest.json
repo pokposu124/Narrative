@@ -1,6 +1,122 @@
 {
-  "timestamp": "2026-12-23T15:44:05.846Z",
+  "timestamp": "2026-12-24T09:41:20.810Z",
   "themes": [
+    {
+      "id": "nuclear-uranium",
+      "name": "원자력/우라늄",
+      "description": "AI 데이터센터 전력 수요 + 탈탄소 정책으로 재조명받는 원자력. SMR, 우라늄 채굴, 유틸리티.",
+      "tickers": [
+        "CCJ",
+        "LEU",
+        "SMR",
+        "OKLO",
+        "VST",
+        "CEG"
+      ],
+      "newsScore": 58.3,
+      "volumeScore": 75,
+      "priceScore": 83.3,
+      "totalScore": 70.4,
+      "prevTotalScore": 2,
+      "scoreDelta": 68.4,
+      "deltaDirection": "▲",
+      "tickerData": [
+        {
+          "ticker": "CCJ",
+          "price": 67.7,
+          "change1d": 1.5144699355225748,
+          "change5d": 5.304084591934203,
+          "volume": 1989331,
+          "avgVolume20d": 2568330,
+          "relativeVolume": 0.7745620695159889,
+          "marketCap": 29485582336,
+          "newsCount48h": 5,
+          "newsPrev48h": 4
+        },
+        {
+          "ticker": "LEU",
+          "price": 79.49,
+          "change1d": 2.753360910031018,
+          "change5d": 14.869944175320848,
+          "volume": 768325,
+          "avgVolume20d": 963580,
+          "relativeVolume": 0.7973650345586252,
+          "marketCap": 1638960512,
+          "newsCount48h": 1,
+          "newsPrev48h": 5
+        },
+        {
+          "ticker": "SMR",
+          "price": 2.86,
+          "change1d": 4.761904761904758,
+          "change5d": 7.924520459282338,
+          "volume": 28881609,
+          "avgVolume20d": 36771520,
+          "relativeVolume": 0.785434189285621,
+          "marketCap": 1174225024,
+          "newsCount48h": 7,
+          "newsPrev48h": 11
+        },
+        {
+          "ticker": "OKLO",
+          "price": 20.48,
+          "change1d": 0.44139283962726755,
+          "change5d": 10.107522162416476,
+          "volume": 6655093,
+          "avgVolume20d": 9946910,
+          "relativeVolume": 0.669061346689575,
+          "marketCap": 3999531008,
+          "newsCount48h": 8,
+          "newsPrev48h": 19
+        },
+        {
+          "ticker": "VST",
+          "price": 147.92,
+          "change1d": -0.2024018351099793,
+          "change5d": 13.548778166591019,
+          "volume": 3098143,
+          "avgVolume20d": 5559920,
+          "relativeVolume": 0.5572279816975784,
+          "marketCap": 50203262976,
+          "newsCount48h": 42,
+          "newsPrev48h": 70
+        },
+        {
+          "ticker": "CEG",
+          "price": 281.66,
+          "change1d": 0.6611629319895724,
+          "change5d": 11.769842723059277,
+          "volume": 2373720,
+          "avgVolume20d": 4994400,
+          "relativeVolume": 0.4752763094666026,
+          "marketCap": 99034054656,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        }
+      ],
+      "headlines": [],
+      "customKpis": [
+        {
+          "label": "우라늄 ETF (URA) 가격",
+          "ticker": "URA",
+          "value": 30.53,
+          "format": "price_usd"
+        },
+        {
+          "label": "URA 1일 변동",
+          "ticker": "URA",
+          "value": 1.6650016650016648,
+          "format": "change_pct"
+        },
+        {
+          "label": "CCJ 매출 성장 YoY",
+          "ticker": "CCJ",
+          "value": 0.007,
+          "format": "financial_pct",
+          "period": "TTM"
+        }
+      ]
+    },
     {
       "id": "ai-infra",
       "name": "AI 인프라",
@@ -14,14 +130,99 @@
         "VRT",
         "DELL"
       ],
-      "newsScore": 5,
-      "volumeScore": 0,
-      "priceScore": 0,
-      "totalScore": 2,
+      "newsScore": 91.7,
+      "volumeScore": 41.7,
+      "priceScore": 66.7,
+      "totalScore": 68,
       "prevTotalScore": 2,
-      "scoreDelta": 0,
-      "deltaDirection": "–",
-      "tickerData": [],
+      "scoreDelta": 66,
+      "deltaDirection": "▲",
+      "tickerData": [
+        {
+          "ticker": "NVDA",
+          "price": 140.81,
+          "change1d": 4.357815163418064,
+          "change5d": 14.21966170739514,
+          "volume": 196558036,
+          "avgVolume20d": 286507980,
+          "relativeVolume": 0.6860473345279946,
+          "marketCap": 3379439861760,
+          "newsCount48h": 248,
+          "newsPrev48h": 246
+        },
+        {
+          "ticker": "AMD",
+          "price": 487.62,
+          "change1d": 2.5187116306450297,
+          "change5d": 7.298928819270268,
+          "volume": 15608814,
+          "avgVolume20d": 26328670,
+          "relativeVolume": 0.5928447582046491,
+          "marketCap": 807043072000,
+          "newsCount48h": 127,
+          "newsPrev48h": 107
+        },
+        {
+          "ticker": "AVGO",
+          "price": 399.65,
+          "change1d": 2.753638093279164,
+          "change5d": 10.804591885342983,
+          "volume": 18022823,
+          "avgVolume20d": 45934500,
+          "relativeVolume": 0.3923591853617651,
+          "marketCap": 1911916199936,
+          "newsCount48h": 123,
+          "newsPrev48h": 112
+        },
+        {
+          "ticker": "MU",
+          "price": 771.03,
+          "change1d": -0.3727799564551651,
+          "change5d": -3.836409729908065,
+          "volume": 23255009,
+          "avgVolume20d": 45043460,
+          "relativeVolume": 0.5162793666383533,
+          "marketCap": 871769047040,
+          "newsCount48h": 166,
+          "newsPrev48h": 217
+        },
+        {
+          "ticker": "SMCI",
+          "price": 27.4,
+          "change1d": 5.465742879137791,
+          "change5d": 18.923604729827055,
+          "volume": 22919900,
+          "avgVolume20d": 31302810,
+          "relativeVolume": 0.7321994415197869,
+          "marketCap": 18062829568,
+          "newsCount48h": 20,
+          "newsPrev48h": 21
+        },
+        {
+          "ticker": "VRT",
+          "price": 186.97,
+          "change1d": 2.8947223598040783,
+          "change5d": 3.2242015019372334,
+          "volume": 3593800,
+          "avgVolume20d": 5504630,
+          "relativeVolume": 0.6528685851728454,
+          "marketCap": 71994744832,
+          "newsCount48h": 26,
+          "newsPrev48h": 25
+        },
+        {
+          "ticker": "DELL",
+          "price": 360.77,
+          "change1d": 3.4554943794448136,
+          "change5d": 11.797327352506102,
+          "volume": 4348530,
+          "avgVolume20d": 7511620,
+          "relativeVolume": 0.578907079964109,
+          "marketCap": 224951697408,
+          "newsCount48h": 40,
+          "newsPrev48h": 50
+        }
+      ],
       "headlines": [],
       "customKpis": [
         {
@@ -58,14 +259,75 @@
         "NOW",
         "CRM"
       ],
-      "newsScore": 5,
-      "volumeScore": 0,
-      "priceScore": 0,
-      "totalScore": 2,
+      "newsScore": 83.3,
+      "volumeScore": 33.3,
+      "priceScore": 41.7,
+      "totalScore": 55.4,
       "prevTotalScore": 2,
-      "scoreDelta": 0,
-      "deltaDirection": "–",
-      "tickerData": [],
+      "scoreDelta": 53.4,
+      "deltaDirection": "▲",
+      "tickerData": [
+        {
+          "ticker": "MSFT",
+          "price": 460.21,
+          "change1d": 0.28327994595889266,
+          "change5d": 8.979606939036172,
+          "volume": 12419035,
+          "avgVolume20d": 31431010,
+          "relativeVolume": 0.39512045588099143,
+          "marketCap": 3417608814592,
+          "newsCount48h": 155,
+          "newsPrev48h": 215
+        },
+        {
+          "ticker": "GOOGL",
+          "price": 289.42,
+          "change1d": -0.17246136865342163,
+          "change5d": 8.80451632621593,
+          "volume": 17970158,
+          "avgVolume20d": 36537520,
+          "relativeVolume": 0.4918275241450432,
+          "marketCap": 3558129532928,
+          "newsCount48h": 182,
+          "newsPrev48h": 226
+        },
+        {
+          "ticker": "PLTR",
+          "price": 207.83,
+          "change1d": 1.0109356014580861,
+          "change5d": 13.593131943901767,
+          "volume": 17579355,
+          "avgVolume20d": 20394350,
+          "relativeVolume": 0.8619718206267912,
+          "marketCap": 500765884416,
+          "newsCount48h": 60,
+          "newsPrev48h": 62
+        },
+        {
+          "ticker": "NOW",
+          "price": 78.08,
+          "change1d": -1.0392902408111626,
+          "change5d": 2.858645849372382,
+          "volume": 12625809,
+          "avgVolume20d": 22461630,
+          "relativeVolume": 0.562105644158505,
+          "marketCap": 81040564224,
+          "newsCount48h": 18,
+          "newsPrev48h": 17
+        },
+        {
+          "ticker": "CRM",
+          "price": 153.8,
+          "change1d": -0.5753442368608096,
+          "change5d": -1.8944958472676723,
+          "volume": 6655023,
+          "avgVolume20d": 10862420,
+          "relativeVolume": 0.6126648573706411,
+          "marketCap": 122424803328,
+          "newsCount48h": 31,
+          "newsPrev48h": 26
+        }
+      ],
       "headlines": [],
       "customKpis": [
         {
@@ -92,559 +354,6 @@
       ]
     },
     {
-      "id": "geopolitics-hormuz",
-      "name": "호르무즈/지정학 리스크",
-      "description": "중동 긴장, 원유 공급 차질 우려, 방산 수요 증가. 에너지 가격 상승 시 수혜 섹터.",
-      "tickers": [
-        "XOM",
-        "CVX",
-        "OXY",
-        "LMT",
-        "RTX",
-        "NOC",
-        "FRO",
-        "STNG"
-      ],
-      "newsScore": 5,
-      "volumeScore": 0,
-      "priceScore": 0,
-      "totalScore": 2,
-      "prevTotalScore": 2,
-      "scoreDelta": 0,
-      "deltaDirection": "–",
-      "tickerData": [],
-      "headlines": [],
-      "customKpis": [
-        {
-          "label": "WTI 원유 현재가 ($/bbl)",
-          "ticker": "CL=F",
-          "value": 80.96,
-          "format": "price_usd"
-        },
-        {
-          "label": "WTI 1일 변동",
-          "ticker": "CL=F",
-          "value": -4.007588332938119,
-          "format": "change_pct"
-        },
-        {
-          "label": "LMT 영업이익률",
-          "ticker": "LMT",
-          "value": 0.108260006,
-          "format": "financial_pct",
-          "period": "TTM"
-        }
-      ]
-    },
-    {
-      "id": "inflation-rates",
-      "name": "인플레이션/금리",
-      "description": "연준 통화정책, 국채 금리 변동, 은행주 수익성. 금·채권·금융주 복합 내러티브.",
-      "tickers": [
-        "TLT",
-        "GLD",
-        "XLF",
-        "JPM",
-        "KRE"
-      ],
-      "newsScore": 5,
-      "volumeScore": 0,
-      "priceScore": 0,
-      "totalScore": 2,
-      "prevTotalScore": 2,
-      "scoreDelta": 0,
-      "deltaDirection": "–",
-      "tickerData": [],
-      "headlines": [],
-      "customKpis": [
-        {
-          "label": "미국 10Y 국채금리",
-          "ticker": "^TNX",
-          "value": 5.024,
-          "format": "price_rate"
-        },
-        {
-          "label": "미국 3M 국채금리",
-          "ticker": "^IRX",
-          "value": 4.3380003,
-          "format": "price_rate"
-        },
-        {
-          "label": "금 현물가 ($/oz)",
-          "ticker": "GC=F",
-          "value": 3593.1,
-          "format": "price_usd"
-        }
-      ]
-    },
-    {
-      "id": "nuclear-uranium",
-      "name": "원자력/우라늄",
-      "description": "AI 데이터센터 전력 수요 + 탈탄소 정책으로 재조명받는 원자력. SMR, 우라늄 채굴, 유틸리티.",
-      "tickers": [
-        "CCJ",
-        "LEU",
-        "SMR",
-        "OKLO",
-        "VST",
-        "CEG"
-      ],
-      "newsScore": 5,
-      "volumeScore": 0,
-      "priceScore": 0,
-      "totalScore": 2,
-      "prevTotalScore": 2,
-      "scoreDelta": 0,
-      "deltaDirection": "–",
-      "tickerData": [],
-      "headlines": [],
-      "customKpis": [
-        {
-          "label": "우라늄 ETF (URA) 가격",
-          "ticker": "URA",
-          "value": 30.21,
-          "format": "price_usd"
-        },
-        {
-          "label": "URA 1일 변동",
-          "ticker": "URA",
-          "value": 0.5994005994005984,
-          "format": "change_pct"
-        },
-        {
-          "label": "CCJ 매출 성장 YoY",
-          "ticker": "CCJ",
-          "value": 0.007,
-          "format": "financial_pct",
-          "period": "TTM"
-        }
-      ]
-    },
-    {
-      "id": "glp1",
-      "name": "비만치료제 (GLP-1)",
-      "description": "세마글루타이드·티르제파타이드 등 GLP-1 계열 비만·당뇨 치료제 시장 급성장. 차세대 파이프라인 경쟁.",
-      "tickers": [
-        "LLY",
-        "NVO",
-        "VKTX",
-        "AMGN"
-      ],
-      "newsScore": 5,
-      "volumeScore": 0,
-      "priceScore": 0,
-      "totalScore": 2,
-      "prevTotalScore": 2,
-      "scoreDelta": 0,
-      "deltaDirection": "–",
-      "tickerData": [],
-      "headlines": [],
-      "customKpis": [
-        {
-          "label": "LLY 분기 매출 (SEC)",
-          "ticker": "LLY",
-          "value": 24397000000,
-          "format": "price_billions",
-          "period": "2026 Q3"
-        },
-        {
-          "label": "LLY 매출 성장 YoY",
-          "ticker": "LLY",
-          "value": 0.386,
-          "format": "financial_pct",
-          "period": "TTM"
-        },
-        {
-          "label": "NVO 매출 성장 YoY",
-          "ticker": "NVO",
-          "value": 0.056,
-          "format": "financial_pct",
-          "period": "TTM"
-        }
-      ]
-    },
-    {
-      "id": "quantum",
-      "name": "양자컴퓨팅",
-      "description": "양자 우위 달성 기대감과 정부·빅테크 투자 확대. 소형 순수 플레이 종목 중심의 투기적 테마.",
-      "tickers": [
-        "IONQ",
-        "RGTI",
-        "QBTS",
-        "QUBT"
-      ],
-      "newsScore": 5,
-      "volumeScore": 0,
-      "priceScore": 0,
-      "totalScore": 2,
-      "prevTotalScore": 2,
-      "scoreDelta": 0,
-      "deltaDirection": "–",
-      "tickerData": [],
-      "headlines": [],
-      "customKpis": [
-        {
-          "label": "양자컴퓨팅 ETF (QTUM)",
-          "ticker": "QTUM",
-          "value": 126.81,
-          "format": "price_usd"
-        },
-        {
-          "label": "QTUM 1일 변동",
-          "ticker": "QTUM",
-          "value": -1.0289600922949191,
-          "format": "change_pct"
-        },
-        {
-          "label": "IONQ 매출 성장 YoY",
-          "ticker": "IONQ",
-          "value": 3.36,
-          "format": "financial_pct",
-          "period": "TTM"
-        }
-      ]
-    },
-    {
-      "id": "semicap",
-      "name": "반도체 장비",
-      "description": "첨단 노드 팹 투자 싸이클. EUV 리소그래피, 식각·증착 장비. 온쇼어링 및 중국 수출 규제 영향.",
-      "tickers": [
-        "ASML",
-        "AMAT",
-        "LRCX",
-        "KLAC"
-      ],
-      "newsScore": 5,
-      "volumeScore": 0,
-      "priceScore": 0,
-      "totalScore": 2,
-      "prevTotalScore": 2,
-      "scoreDelta": 0,
-      "deltaDirection": "–",
-      "tickerData": [],
-      "headlines": [],
-      "customKpis": [
-        {
-          "label": "ASML 매출 성장 YoY",
-          "ticker": "ASML",
-          "value": 0.552,
-          "format": "financial_pct",
-          "period": "TTM"
-        },
-        {
-          "label": "ASML 영업이익률",
-          "ticker": "ASML",
-          "value": 0.38551998,
-          "format": "financial_pct",
-          "period": "TTM"
-        },
-        {
-          "label": "AMAT 매출 성장 YoY",
-          "ticker": "AMAT",
-          "value": 0.531,
-          "format": "financial_pct",
-          "period": "TTM"
-        }
-      ]
-    },
-    {
-      "id": "cybersecurity",
-      "name": "사이버보안",
-      "description": "AI 기반 위협 증가로 보안 지출 확대. 제로트러스트, SASE, 클라우드 네이티브 보안 플랫폼.",
-      "tickers": [
-        "CRWD",
-        "PANW",
-        "ZS",
-        "FTNT",
-        "S"
-      ],
-      "newsScore": 5,
-      "volumeScore": 0,
-      "priceScore": 0,
-      "totalScore": 2,
-      "prevTotalScore": 2,
-      "scoreDelta": 0,
-      "deltaDirection": "–",
-      "tickerData": [],
-      "headlines": [],
-      "customKpis": [
-        {
-          "label": "CRWD 매출 성장 YoY",
-          "ticker": "CRWD",
-          "value": 0.283,
-          "format": "financial_pct",
-          "period": "TTM"
-        },
-        {
-          "label": "CRWD 영업이익률",
-          "ticker": "CRWD",
-          "value": -0.012560001,
-          "format": "financial_pct",
-          "period": "TTM"
-        },
-        {
-          "label": "PANW 매출 성장 YoY",
-          "ticker": "PANW",
-          "value": 0.392,
-          "format": "financial_pct",
-          "period": "TTM"
-        }
-      ]
-    },
-    {
-      "id": "power-datacenter",
-      "name": "전력/데이터센터",
-      "description": "AI 데이터센터의 폭발적 전력 소비 증가. 전력망 인프라, 변압기, IPP(독립발전사업자) 수혜.",
-      "tickers": [
-        "GEV",
-        "ETN",
-        "PWR",
-        "NRG",
-        "TLN"
-      ],
-      "newsScore": 5,
-      "volumeScore": 0,
-      "priceScore": 0,
-      "totalScore": 2,
-      "prevTotalScore": 2,
-      "scoreDelta": 0,
-      "deltaDirection": "–",
-      "tickerData": [],
-      "headlines": [
-        {
-          "ticker": "GEV",
-          "headline": "Nuclear Stocks Split as Cash-Generative Power Producers and Equipment Suppliers Outpace Speculative Fuel and Reactor Names",
-          "source": "ChartMill",
-          "url": "https://finnhub.io/api/news?id=b62f655986c05f9caff5f09d96d64ba274ab2849a3ca9f3f4181bd85a68fc52d",
-          "datetime": 1798031176
-        },
-        {
-          "ticker": "PWR",
-          "headline": "Here's How Much a $1000 Investment in Quanta Services Made 10 Years Ago Would Be Worth Today",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b34ff57d097e5589ca325bea16ffa20cf548459c8c7a18b252068af2ec10a591",
-          "datetime": 1798029003
-        },
-        {
-          "ticker": "GEV",
-          "headline": "Forget Gas Turbines: This Stock Offers a Faster Path to AI Data Center Power",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=9418005bf09bffa910fe5e2b53afb96766a0428d477f33cd0fa7dc963b2a2e13",
-          "datetime": 1797996902
-        },
-        {
-          "ticker": "ETN",
-          "headline": "Eaton (ETN) Falls More Steeply Than Broader Market: What Investors Need to Know",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=f555d1f0ada174e9a439dc4027e0de94f4d8fbad2c00435eea2f20d75db7d294",
-          "datetime": 1797976205
-        },
-        {
-          "ticker": "GEV",
-          "headline": "Bloom Energy Falls 3%, Vertiv Down 7% as Chip Export Curbs Hit AI Infrastructure Stocks",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=7f7c31fb6abfb7f58ec44886442c88d178d0563452191ace6d95ff214854653b",
-          "datetime": 1797969688
-        },
-        {
-          "ticker": "ETN",
-          "headline": "Vertiv Lost 42% in Six Months Even as Sales Jumped 61%. February Is the Real Test",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=949a3c5f6d37888c8f2a732641f95777b83e262868003b8ad511cfafd8fd0aca",
-          "datetime": 1797959229
-        },
-        {
-          "ticker": "GEV",
-          "headline": "Shares of solar stocks are trading lower amid possible sympathy with First Solar after Jefferies cut its price target on the stock from $271 to $266.",
-          "source": "Benzinga",
-          "url": "https://finnhub.io/api/news?id=8c40372ed94ee6f9a7cfa2b7b17968e64c16ea264204d28c69e160d918297b36",
-          "datetime": 1797954264
-        },
-        {
-          "ticker": "GEV",
-          "headline": "Own GE Vernova? Its $46 Billion Prepaid Isn't Yours",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=997bfd7317b38d1a650e3ce1543e5ab96d6debdbe974d6af2b664ccd0430d357",
-          "datetime": 1797953421
-        },
-        {
-          "ticker": "ETN",
-          "headline": "Own GE Vernova? Its $46 Billion Prepaid Isn't Yours",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=997bfd7317b38d1a650e3ce1543e5ab96d6debdbe974d6af2b664ccd0430d357",
-          "datetime": 1797953421
-        },
-        {
-          "ticker": "PWR",
-          "headline": "Dycom's Communications Margin Falls: Can It Recover in FY28?",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=daddbff0183bf198050de25e73505bb5b60f92b39d2edc033b41ae346167dcf9",
-          "datetime": 1797952260
-        },
-        {
-          "ticker": "PWR",
-          "headline": "Quanta vs. EMCOR: Which Infrastructure Stock Is a Better Buy for 2027?",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=fa12e7839529e8fc52e8193f0cace8b4dc13d55f859b57aa88e9e5e41e057d68",
-          "datetime": 1797950760
-        },
-        {
-          "ticker": "PWR",
-          "headline": "Can Delayed Pipeline Projects Support MasTec's Revenue Growth in 2027?",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=065bf6cf9afdf9cef0abcf6f304caa94630bb3163a1c61b74f9517653c209fd6",
-          "datetime": 1797950640
-        },
-        {
-          "ticker": "GEV",
-          "headline": "Collapse at Anthropic’s $45B Site Adds to Caterpillar’s 2 GW Generator Problem",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=9729e5b1d0ac4bb0dcde854c624b2ec514a55ea830b0ac6010afbc72a291892d",
-          "datetime": 1797945855
-        },
-        {
-          "ticker": "GEV",
-          "headline": "This Week In Energy Transition - Eranovum Expands Renewable EV Charging Across Europe",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=e3256c96fa9eb0e4e47be83a333293b044a8fada136f356cecee5ae4bce063f3",
-          "datetime": 1797939423
-        },
-        {
-          "ticker": "ETN",
-          "headline": "Zacks Industry Outlook Highlights Eaton, Emerson Electric, Powell Industries and Franklin Electric",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=1819e5ee3e92f139231cc7ac4fe57c235300dc8b518968bb7013177400dff1fc",
-          "datetime": 1797921480
-        },
-        {
-          "ticker": "GEV",
-          "headline": "Trump Says Alabama, Louisiana and West Virginia “Want Your Business, Now.” Can Red States Keep Nvidia’s Buyers Building?",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=1b11b42649b45731086e15deaf80b72efbb94953bec69b393ddf79d46254c68d",
-          "datetime": 1797912772
-        },
-        {
-          "ticker": "PWR",
-          "headline": "Powerfleet Announces Leadership Transition",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=0af5a53ccba059c5d1aa256bd6414c5a196e9a4f69583fa5d85735f4ff63d75b",
-          "datetime": 1797887100
-        },
-        {
-          "ticker": "GEV",
-          "headline": "The 1 AI Infrastructure Stock I'd Buy Before 2027",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=6e100e0d385bf57774fb45854b2c44e76ea39f236c73d34ca8e61ee98bedb7bf",
-          "datetime": 1797878341
-        },
-        {
-          "ticker": "GEV",
-          "headline": "Elon Musk Says AI Running on the Sun’s Power Could Be ‘Quadrillions More Than Human’ and He’s Already Building for It in Space",
-          "source": "Benzinga",
-          "url": "https://finnhub.io/api/news?id=e889e11f6b94c758a567eb5ef5362150f9ac72a0cb62eaf8f2fa1e98b9785661",
-          "datetime": 1797876905
-        },
-        {
-          "ticker": "PWR",
-          "headline": "Quanta Services' 765-kV Projects: Could Bookings Accelerate in 2027?",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=a96feb90a254082bf8fd0cf9d7579946bf1a6b99af452ee32333c18e1d44c6af",
-          "datetime": 1797871860
-        },
-        {
-          "ticker": "ETN",
-          "headline": "Can Powell Sustain Margin Momentum Amid Cost Pressures?",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=a93557f773d413caee7e23495339ca63d762fd623936d2819da376b4366e5689",
-          "datetime": 1797862800
-        },
-        {
-          "ticker": "ETN",
-          "headline": "Latin America Data Center UPS Market Forecast to Reach 536 MW of Installed Capacity by 2031, Profiling ABB, Eaton, Schneider Electric & Other Key Players",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=8651388ac24d09db863e5f731be7e58d1e489e6f2ab8d72688508b92bff8991d",
-          "datetime": 1797861780
-        },
-        {
-          "ticker": "PWR",
-          "headline": "Is Quanta Stock Paying You Enough For The Swings?",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=f5ef5340a4cf43ebac0b2eccdf5949a43884bae31ad42b2a4cfc84e6781831b4",
-          "datetime": 1797861606
-        },
-        {
-          "ticker": "ETN",
-          "headline": "Can SolarEdge's US-Made Optimizer Give It a Competitive Edge?",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c5790d002308a7d027eee888799f9f97438dc8f04b2a47730f833cb6f2ea8517",
-          "datetime": 1797858480
-        },
-        {
-          "ticker": "ETN",
-          "headline": "4 Manufacturing Electronics Stocks to Watch on Promising Industry Trends",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b4cc07e4404a46cc4c8a4508f72525bcb4c140eafdfb13171c6aafbf64458fde",
-          "datetime": 1797858240
-        },
-        {
-          "ticker": "PWR",
-          "headline": "Tom Lee Calls Tesla a ‘Granny Shot’ After Elon Musk Predicts Used Model S, X Could Outprice New Ones",
-          "source": "Benzinga",
-          "url": "https://finnhub.io/api/news?id=2004b7c1b3db46e3228fb8f9ca808653fe9bc8ebd41e5c58edf99f44fc43bc64",
-          "datetime": 1797830447
-        },
-        {
-          "ticker": "ETN",
-          "headline": "Tracking Philippe Laffont's Coatue Management Portfolio - Q3 2026 Update",
-          "source": "SeekingAlpha",
-          "url": "https://finnhub.io/api/news?id=477da7537a171f3e0e3efe0362bd4646fe2e7ab21dc3cf4e92aa4cb6f4de7cd9",
-          "datetime": 1797805352
-        },
-        {
-          "ticker": "PWR",
-          "headline": "Quanta Services Just Gained 18% in a Month. Take Profits, or Buy More?",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b70160b9c45ec19e8e34232dd610ef0d3f4cedd88e73e1f6df3adfe19a3d82f6",
-          "datetime": 1797804488
-        },
-        {
-          "ticker": "PWR",
-          "headline": "3 US Stocks Tied To AI Data Center Power And Permitting চাপ",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=950d8462baffdd3237cb3eb9edd2317cfdf355a75e52dc62cb03b8b2a6ef22ed",
-          "datetime": 1797790117
-        },
-        {
-          "ticker": "ETN",
-          "headline": "3 AI Infrastructure Stocks For The New Data Center Power Buildout",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=d2957df39deaf4e3fc78ff3b6e7a99d201e92feda80f3d4acd9cc8719b0df219",
-          "datetime": 1797786513
-        }
-      ],
-      "customKpis": [
-        {
-          "label": "천연가스 현재가 ($/MMBtu)",
-          "ticker": "NG=F",
-          "value": 3.206,
-          "format": "price_usd"
-        },
-        {
-          "label": "천연가스 1일 변동",
-          "ticker": "NG=F",
-          "value": 0.785916378497325,
-          "format": "change_pct"
-        },
-        {
-          "label": "GEV 매출 성장 YoY",
-          "ticker": "GEV",
-          "value": 0.268,
-          "format": "financial_pct",
-          "period": "TTM"
-        }
-      ]
-    },
-    {
       "id": "crypto",
       "name": "비트코인/디지털자산",
       "description": "비트코인 기관 채택, ETF 승인 효과, 규제 환경 변화. 채굴사 및 거래소 상장사.",
@@ -655,14 +364,182 @@
         "RIOT"
       ],
       "newsScore": 5,
-      "volumeScore": 0,
-      "priceScore": 0,
-      "totalScore": 2,
+      "volumeScore": 66.7,
+      "priceScore": 91.7,
+      "totalScore": 48.3,
       "prevTotalScore": 2,
-      "scoreDelta": 0,
-      "deltaDirection": "–",
-      "tickerData": [],
+      "scoreDelta": 46.3,
+      "deltaDirection": "▲",
+      "tickerData": [
+        {
+          "ticker": "MSTR",
+          "price": 61.41,
+          "change1d": -0.16257519102585177,
+          "change5d": 14.506803327144318,
+          "volume": 28980167,
+          "avgVolume20d": 35626330,
+          "relativeVolume": 0.8134480032043716,
+          "marketCap": 26752206848,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "COIN",
+          "price": 98.23,
+          "change1d": 1.1845900288421978,
+          "change5d": 13.468873400962359,
+          "volume": 5664653,
+          "avgVolume20d": 9636100,
+          "relativeVolume": 0.58785743194861,
+          "marketCap": 26007711744,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "MARA",
+          "price": 4.77,
+          "change1d": 4.8351648351648295,
+          "change5d": 9.655174379352578,
+          "volume": 23024555,
+          "avgVolume20d": 36775960,
+          "relativeVolume": 0.6260762465480167,
+          "marketCap": 1847928576,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "RIOT",
+          "price": 17.81,
+          "change1d": 3.3062645011600953,
+          "change5d": 6.391874011075611,
+          "volume": 9786572,
+          "avgVolume20d": 14647710,
+          "relativeVolume": 0.6681298305332369,
+          "marketCap": 6682026496,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        }
+      ],
       "headlines": [
+        {
+          "ticker": "COIN",
+          "headline": "Tokenized Stock Listings Grew 24x in 2026, but Trading Crowds Into 15 Names",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=b93377d43b1deec902c7df5e8d54ba21e2b0f72defc82bee42074686f6870cab",
+          "datetime": 1798084800
+        },
+        {
+          "ticker": "MSTR",
+          "headline": "Strategy: I'm Down 50%, But I've Seen This Movie Before",
+          "source": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=cb6fa673998d1765740124b48348058d2ea4f448e79cdf00dd44fc60c7e46033",
+          "datetime": 1798081968
+        },
+        {
+          "ticker": "MSTR",
+          "headline": "How Rare Could Owning One Whole Bitcoin Eventually Become?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=b7a9150722978df7defbb319d80e141021a0ccbe6db41457f70df95246ff8ed6",
+          "datetime": 1798078991
+        },
+        {
+          "ticker": "MSTR",
+          "headline": "Did Tesla Really Sell 75% of Its Bitcoin?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=2018ea2c310e2a2177ae3c9ca39098a87162b311b79730dbad442e0b313252ce",
+          "datetime": 1798065543
+        },
+        {
+          "ticker": "MSTR",
+          "headline": "Peter Schiff warns Saylor’s company of bankruptcy",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=36fc0240fe73dfa06d3336c3c6f2a609e736d8f95cbd28ad265e7bec411c57c2",
+          "datetime": 1798062600
+        },
+        {
+          "ticker": "COIN",
+          "headline": "Bitcoin Is Recovering. Why Is Crypto Market Sentiment Still in Extreme Fear?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=9d7c57f6a09bc11850ee8e3e8b8c01b422d2d32e2f9beb15a883832bdc023fe3",
+          "datetime": 1798061811
+        },
+        {
+          "ticker": "COIN",
+          "headline": "Bitcoin bulls face a $9 billion options expiry on Christmas Day",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=c5a6d5675c20ce3c5ef5d3e928b2785de86623023fa4a2ed0177e35e6662c152",
+          "datetime": 1798060200
+        },
+        {
+          "ticker": "COIN",
+          "headline": "Coinbase Global (COIN) Joins Post Quantum Alliance To Protect Ethereum Security",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=386387bf1afdd0f1c2b5a0361f73e1f54efbafa92da5da18bfee6122a6f772f3",
+          "datetime": 1798056365
+        },
+        {
+          "ticker": "COIN",
+          "headline": "Anthropic Turns One of Bitcoin's Biggest Fears on Its Head",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=7f5ec0ab4b80518920dfb019e12bab6ca925705caaa49bc7324d5964ae28d9f7",
+          "datetime": 1798056244
+        },
+        {
+          "ticker": "MSTR",
+          "headline": "Why Ether Beats Hyperliquid in 2027",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=36bcaf23405998d9564dd3ca668b6af37c35aa75e7f501cdc50445ede9fc5b5d",
+          "datetime": 1798054944
+        },
+        {
+          "ticker": "COIN",
+          "headline": "Coinbase faces a threat its customers can't ignore",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=158134aa9a8634978b0c023cea015abea2e480c7eec51eb3f43e26de79a0f8c4",
+          "datetime": 1798049220
+        },
+        {
+          "ticker": "MSTR",
+          "headline": "Strategy Eliminated eBay (EBAY) Position as Stock Reaches Valuation Targets",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f27addf0919aec2c29e49119a77df72a2357d8101937de9ccda62b8fed70f652",
+          "datetime": 1798046923
+        },
+        {
+          "ticker": "COIN",
+          "headline": "Coinbase Warns Fed Rate Hikes, Quantum Fears Could Weigh on Crypto in 2027",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=005c5cab4eb19d57a41f2110017cc2b4473291a5a28617ac6c13eead1c94d5d4",
+          "datetime": 1798046340
+        },
+        {
+          "ticker": "COIN",
+          "headline": "Coinbase launches connector in Meta's Muse AI assistant",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=4bfe465250464f3d2117a06b619df2a175ed12ef419e81b1de10f99654bd8ca9",
+          "datetime": 1798045727
+        },
+        {
+          "ticker": "COIN",
+          "headline": "Crypto Regulation: How Political Uncertainty Creates Volatility and Risk",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=b01c76a5f11c6a112562788408224826283961e78615df03fb07e703482ce648",
+          "datetime": 1798045238
+        },
+        {
+          "ticker": "COIN",
+          "headline": "Bitmine forms post-quantum alliance to secure Ethereum validators",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=127c5557b35a8d1c6b7f6b3e552306f3feb62a4791366881da0b796f949a4a06",
+          "datetime": 1798045037
+        },
+        {
+          "ticker": "MSTR",
+          "headline": "Crypto Stock Jumps as Anthropic AI Research Triggers Fresh Bitcoin Buying",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=825ae71ad0c16113159a25f90c521619e36e3009ccfda9e349706ddbcdfa3012",
+          "datetime": 1798035487
+        },
         {
           "ticker": "MSTR",
           "headline": "US Stock Market Today: S&P 500 Futures Edge Higher On Core PCE Inflation Test",
@@ -671,18 +548,11 @@
           "datetime": 1798031442
         },
         {
-          "ticker": "COIN",
-          "headline": "World Liberty Financial Moved $256 Million to Wallets Linked to Trump",
+          "ticker": "MSTR",
+          "headline": "Strategy Inc (MSTR) is Attracting Investor Attention: Here is What You Should Know",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=4d7c67ba00be58a1f07dec80fa9646a7652e63939287de9bb7c2fa8025dc84db",
-          "datetime": 1798029144
-        },
-        {
-          "ticker": "COIN",
-          "headline": "‘No Immediate Threat’: Coinbase CEO Says Crypto Is Preparing for Quantum Computing Threat Faster Than the Rest of the World",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=33a7f0fe31ec038e8509aaffe99cd99ba4c0197a0b68523d5e7ce17ebd307bd0",
-          "datetime": 1798028690
+          "url": "https://finnhub.io/api/news?id=508b42ba468e16896859c29a13bedcac6133ee4551d8b811c8666cb45e99d09f",
+          "datetime": 1798030805
         },
         {
           "ticker": "MSTR",
@@ -690,104 +560,6 @@
           "source": "Yahoo",
           "url": "https://finnhub.io/api/news?id=c7ee4fe68cee98dfd9a2fe4c25e138aabb9bed2d87cb4ca86d50fca264f18c3d",
           "datetime": 1798025739
-        },
-        {
-          "ticker": "MSTR",
-          "headline": "Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=18514beb318ca7372b77e9b764ff350c71c7b336b693423f841269492c108466",
-          "datetime": 1798024802
-        },
-        {
-          "ticker": "COIN",
-          "headline": "Zcash Tops $840 as Bitcoin and Crypto Rally After Anthropic Posts Cryptography Notes",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=30da5c97723d6a75bc9fb68496912f05ccd9792ef2e06d0a6b4921a4c51024ae",
-          "datetime": 1798021843
-        },
-        {
-          "ticker": "MSTR",
-          "headline": "Bitmax sells all 551.5 BTC in two days at half its cost, and its stock hits limit up again",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=9e98e1b6178a5cbb036f5e96b13899d7dfe739d07ead4e36d407cb2c5241827e",
-          "datetime": 1798013512
-        },
-        {
-          "ticker": "MSTR",
-          "headline": "What's Going On With Strive Stock Tuesday?",
-          "source": "Benzinga",
-          "url": "https://finnhub.io/api/news?id=31c61b43db841b36490e8206d424fb1b5b832328f74027f51a8e17f15af43385",
-          "datetime": 1798009496
-        },
-        {
-          "ticker": "COIN",
-          "headline": "What's Going On With Strive Stock Tuesday?",
-          "source": "Benzinga",
-          "url": "https://finnhub.io/api/news?id=31c61b43db841b36490e8206d424fb1b5b832328f74027f51a8e17f15af43385",
-          "datetime": 1798009496
-        },
-        {
-          "ticker": "COIN",
-          "headline": "BMNR Has Billions In Staked Ethereum At Stake As It Leads Quantum Security Push With Coinbase, BNY",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=54b068a60984494af8b2b98626d4bcd9826bcecfe549ddd39026a0147f3d1da7",
-          "datetime": 1798007969
-        },
-        {
-          "ticker": "MSTR",
-          "headline": "Bitcoin Rallies After Anthropic Research on Quantum Threat",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=3cc7915d2ec44e465412ac45fbabfb9baa45eee8ec5b354bb821698f7b18de1d",
-          "datetime": 1798005428
-        },
-        {
-          "ticker": "COIN",
-          "headline": "Bitcoin Rallies After Anthropic Research on Quantum Threat",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=3cc7915d2ec44e465412ac45fbabfb9baa45eee8ec5b354bb821698f7b18de1d",
-          "datetime": 1798005428
-        },
-        {
-          "ticker": "MSTR",
-          "headline": "Strategy (MSTR) Stock May Be Cheap Despite Fresh Bitcoin Transfer Concerns",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=3237190c8e908b34ebb271ceb36dc1b019c212b602b0238640431b95281ac1ca",
-          "datetime": 1797999541
-        },
-        {
-          "ticker": "MSTR",
-          "headline": "Ross Gerber Goes Bearish on Ethereum After Tom Lee’s BitMine Stops Buying: ‘Nothing to Hold ETH Up Any Longer’",
-          "source": "Benzinga",
-          "url": "https://finnhub.io/api/news?id=e9bb15465848f8ec7dc7b456fa84b9303528e9cb636efcde6458aaaa7dfb150b",
-          "datetime": 1797996044
-        },
-        {
-          "ticker": "MSTR",
-          "headline": "Peter Schiff Says Strategy Should Sell Its Bitcoin And Become An ETF To 'Avoid Bankruptcy' – Saylor Is Buying Back Preferred Shares",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=6543002665638bf76cc58d9c8cd4b7d2bfb1bf4d489056abf8650bb7dc81cefd",
-          "datetime": 1797994679
-        },
-        {
-          "ticker": "MSTR",
-          "headline": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong].",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=8860568dc8218504e2c8c397395d7662749708fc444197b595f16666b784cf8a",
-          "datetime": 1797994202
-        },
-        {
-          "ticker": "COIN",
-          "headline": "Strategy, Coinbase Stocks Rise Overnight as Anthropic’s Claude Puts Bitcoin’s Quantum Defense Under the Microscope",
-          "source": "Benzinga",
-          "url": "https://finnhub.io/api/news?id=0ce067c987d121ccffce274b972955e87ada14dd614c202c941f483e806a0114",
-          "datetime": 1797987606
-        },
-        {
-          "ticker": "COIN",
-          "headline": "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=1c328c6ee8d62fbe098aef1c294c0bfa46e28fe4eafb5926d27452f608151420",
-          "datetime": 1797980662
         },
         {
           "ticker": "MARA",
@@ -802,20 +574,6 @@
           "source": "Yahoo",
           "url": "https://finnhub.io/api/news?id=ba1beecfdb0d97076ea4e0b8910e61d4f4c4e62515d1483dc21acdf8d504a297",
           "datetime": 1797976800
-        },
-        {
-          "ticker": "COIN",
-          "headline": "Strategy, MP Materials, Coherent, Coinbase and Bitmine: Why These 5 Stocks Are on Investors' Radar Today",
-          "source": "Benzinga",
-          "url": "https://finnhub.io/api/news?id=ceebf08cadeda9d496977788987071da9edd1dc63f94a2824beae712339674b2",
-          "datetime": 1797973794
-        },
-        {
-          "ticker": "COIN",
-          "headline": "Coinbase is down 58% this year and it's not even the worst crypto stock",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c839860e1c205c8b270a5f233d3c8a7d52550acd930becde83ba4b3ca76e6de1",
-          "datetime": 1797973200
         },
         {
           "ticker": "MARA",
@@ -878,20 +636,162 @@
         {
           "label": "비트코인 현재가 (USD)",
           "ticker": "BTC-USD",
-          "value": 46271.65,
+          "value": 48273.36,
           "format": "price_usd"
         },
         {
           "label": "BTC 1일 변동",
           "ticker": "BTC-USD",
-          "value": -3.54749944292173,
+          "value": 2.708249513249547,
           "format": "change_pct"
         },
         {
           "label": "이더리움 현재가 (USD)",
           "ticker": "ETH-USD",
-          "value": 1487.05,
+          "value": 1571.43,
           "format": "price_usd"
+        }
+      ]
+    },
+    {
+      "id": "geopolitics-hormuz",
+      "name": "호르무즈/지정학 리스크",
+      "description": "중동 긴장, 원유 공급 차질 우려, 방산 수요 증가. 에너지 가격 상승 시 수혜 섹터.",
+      "tickers": [
+        "XOM",
+        "CVX",
+        "OXY",
+        "LMT",
+        "RTX",
+        "NOC",
+        "FRO",
+        "STNG"
+      ],
+      "newsScore": 66.7,
+      "volumeScore": 16.7,
+      "priceScore": 58.3,
+      "totalScore": 47.1,
+      "prevTotalScore": 2,
+      "scoreDelta": 45.1,
+      "deltaDirection": "▲",
+      "tickerData": [
+        {
+          "ticker": "XOM",
+          "price": 159.18,
+          "change1d": 0.32142181886936366,
+          "change5d": 8.359427698785467,
+          "volume": 8769054,
+          "avgVolume20d": 16776380,
+          "relativeVolume": 0.5227023946763247,
+          "marketCap": 649330622464,
+          "newsCount48h": 18,
+          "newsPrev48h": 20
+        },
+        {
+          "ticker": "CVX",
+          "price": 208.5,
+          "change1d": 0.10082097076192231,
+          "change5d": 8.13754610242042,
+          "volume": 4471459,
+          "avgVolume20d": 9604240,
+          "relativeVolume": 0.465571351819613,
+          "marketCap": 406836379648,
+          "newsCount48h": 24,
+          "newsPrev48h": 26
+        },
+        {
+          "ticker": "OXY",
+          "price": 51.93,
+          "change1d": -0.8401756730952793,
+          "change5d": 7.426562145750633,
+          "volume": 4549930,
+          "avgVolume20d": 9955290,
+          "relativeVolume": 0.4570364097881629,
+          "marketCap": 51924533248,
+          "newsCount48h": 7,
+          "newsPrev48h": 6
+        },
+        {
+          "ticker": "LMT",
+          "price": 620.56,
+          "change1d": 0.9467417119432503,
+          "change5d": 7.307627642688811,
+          "volume": 607836,
+          "avgVolume20d": 1119890,
+          "relativeVolume": 0.542764021466394,
+          "marketCap": 143352233984,
+          "newsCount48h": 21,
+          "newsPrev48h": 15
+        },
+        {
+          "ticker": "RTX",
+          "price": 209.39,
+          "change1d": 1.2328369754399453,
+          "change5d": 6.5001773763404405,
+          "volume": 2732918,
+          "avgVolume20d": 4536500,
+          "relativeVolume": 0.602428744626915,
+          "marketCap": 282559348736,
+          "newsCount48h": 11,
+          "newsPrev48h": 11
+        },
+        {
+          "ticker": "NOC",
+          "price": 578.61,
+          "change1d": 0.20956009698649747,
+          "change5d": 6.291792365649436,
+          "volume": 397823,
+          "avgVolume20d": 928720,
+          "relativeVolume": 0.42835623223361186,
+          "marketCap": 82199937024,
+          "newsCount48h": 8,
+          "newsPrev48h": 14
+        },
+        {
+          "ticker": "FRO",
+          "price": 50.66,
+          "change1d": 0.4162537165510283,
+          "change5d": 17.214248997163605,
+          "volume": 2011022,
+          "avgVolume20d": 2805840,
+          "relativeVolume": 0.7167272545832977,
+          "marketCap": 11278075904,
+          "newsCount48h": 1,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "STNG",
+          "price": 81.03,
+          "change1d": 1.0097232610321643,
+          "change5d": 9.900983439568483,
+          "volume": 379273,
+          "avgVolume20d": 849030,
+          "relativeVolume": 0.4467133081280991,
+          "marketCap": 4138919424,
+          "newsCount48h": 1,
+          "newsPrev48h": 0
+        }
+      ],
+      "headlines": [],
+      "customKpis": [
+        {
+          "label": "WTI 원유 현재가 ($/bbl)",
+          "ticker": "CL=F",
+          "value": 80.79,
+          "format": "price_usd"
+        },
+        {
+          "label": "WTI 1일 변동",
+          "ticker": "CL=F",
+          "value": -0.615081805880182,
+          "format": "change_pct"
+        },
+        {
+          "label": "LMT 영업이익률",
+          "ticker": "LMT",
+          "value": 0.108260006,
+          "format": "financial_pct",
+          "period": "TTM"
         }
       ]
     },
@@ -906,14 +806,112 @@
         "BIDU"
       ],
       "newsScore": 5,
-      "volumeScore": 0,
-      "priceScore": 0,
-      "totalScore": 2,
+      "volumeScore": 91.7,
+      "priceScore": 25,
+      "totalScore": 40.3,
       "prevTotalScore": 2,
-      "scoreDelta": 0,
-      "deltaDirection": "–",
-      "tickerData": [],
+      "scoreDelta": 38.3,
+      "deltaDirection": "▲",
+      "tickerData": [
+        {
+          "ticker": "BABA",
+          "price": 85.12,
+          "change1d": 0.5552274069698746,
+          "change5d": 2.6531652511066395,
+          "volume": 7607788,
+          "avgVolume20d": 8890670,
+          "relativeVolume": 0.8557046881731073,
+          "marketCap": 211907952640,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "PDD",
+          "price": 89.88,
+          "change1d": 0.6156946154707233,
+          "change5d": 3.871487947972343,
+          "volume": 5565465,
+          "avgVolume20d": 7735490,
+          "relativeVolume": 0.7194715525454755,
+          "marketCap": 127934873600,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "JD",
+          "price": 26.96,
+          "change1d": 0.4096834264432008,
+          "change5d": 2.665646799275091,
+          "volume": 5802286,
+          "avgVolume20d": 7124890,
+          "relativeVolume": 0.8143685025312671,
+          "marketCap": 36409479168,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "BIDU",
+          "price": 62.84,
+          "change1d": -0.4751346214760804,
+          "change5d": 2.2786483677919587,
+          "volume": 2330761,
+          "avgVolume20d": 2813690,
+          "relativeVolume": 0.8283645319846892,
+          "marketCap": 21346652160,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        }
+      ],
       "headlines": [
+        {
+          "ticker": "BABA",
+          "headline": "Nvidia stumbled in China; now Intel wants its spot",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=8e7fa11771ae95f17df53455f40032df036d2c4d18679e8c5bd6a978525ad5d0",
+          "datetime": 1798079820
+        },
+        {
+          "ticker": "BABA",
+          "headline": "KWEB’s Prospectus Says Investors in China’s VIE Structures Have “No Ownership” of the Companies Behind Them",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f93024bb9b89e8d34c6010db550e206ebadb3a68c880b06da26392e6dd4abc28",
+          "datetime": 1798075981
+        },
+        {
+          "ticker": "PDD",
+          "headline": "KWEB’s Prospectus Says Investors in China’s VIE Structures Have “No Ownership” of the Companies Behind Them",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f93024bb9b89e8d34c6010db550e206ebadb3a68c880b06da26392e6dd4abc28",
+          "datetime": 1798075981
+        },
+        {
+          "ticker": "PDD",
+          "headline": "Tracking Li Lu's Himalaya Capital Management 13F Portfolio - Q3 2026 Update",
+          "source": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=5edd920d0a127fc14a92529d02bc8020367ad5a4d6ab7b6d4ccc845968a89ec3",
+          "datetime": 1798063171
+        },
+        {
+          "ticker": "BABA",
+          "headline": "Alibaba vs. Target: Which Shopping Stock Is a Better Buy for 2027?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=aa857eb4214cc14d96c14415c666ee35c20adea157b62507478390e20b1adb6e",
+          "datetime": 1798047261
+        },
+        {
+          "ticker": "BABA",
+          "headline": "Hepsiburada, the Turkish Amazon, fell as much as 59% on news it’s leaving Nasdaq. Why doesn’t its 93.5% owner have to buy out everyone else?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=ca7a71fdf8e53c9dcdca2ab36483e0d725adb520412f9e251d34186812bb20bf",
+          "datetime": 1798032600
+        },
+        {
+          "ticker": "BABA",
+          "headline": "Forget Nvidia: Intel Has More to Lose From the 331-0 Chip Export Bill",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=463d1fa3db8a850473a40576f6b2e92a8ffa2db5c19c6f8cfe3448f937e3a1fb",
+          "datetime": 1798019795
+        },
         {
           "ticker": "BABA",
           "headline": "Fangzhou Earns Three Analysys Honors for AI and Digital Innovation",
@@ -971,41 +969,6 @@
           "datetime": 1797970752
         },
         {
-          "ticker": "BABA",
-          "headline": "Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=0ae3a38592a83149f7d064fdbcdf34626d4ed1d61da27ca0b56b89c17ecdc146",
-          "datetime": 1797970629
-        },
-        {
-          "ticker": "BABA",
-          "headline": "Intel Falls 4% Despite China AI Chip Pledges as House Passes “Most Comprehensive Package of Export Controls”",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=00d8edf7b0c410251b88cb208e7c420dc11ff63440cd58f4e4ff9ae8d1da4fec",
-          "datetime": 1797969646
-        },
-        {
-          "ticker": "BABA",
-          "headline": "Intel's $20 Billion in China AI Chip Commitments Could Take Years to Deliver",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=319fdacfa5c94ecbd239a8f631dc0a26c78f9843052a773565faefa716925624",
-          "datetime": 1797968954
-        },
-        {
-          "ticker": "BABA",
-          "headline": "A $22 Billion Reason to Buy Intel Stock Today",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=27178bd28c8eea6c84eb540230cf6635d4d55992d8a890c19ae8282cb67c8a46",
-          "datetime": 1797966129
-        },
-        {
-          "ticker": "BABA",
-          "headline": "Top Midday Stories: Intel Reportedly Secures Major Chip Commitments From Chinese Firms; Shell to Sell Silicon Ranch Stake to Apollo for $1.46 Billion",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=59929cdc11b66bebde06d3712d69416b04a79151048af7f11b6e4796779c8253",
-          "datetime": 1797959006
-        },
-        {
           "ticker": "PDD",
           "headline": "Is It Worth Investing in PDD Holdings Inc. Sponsored ADR (PDD) Based on Wall Street's Bullish Views?",
           "source": "Yahoo",
@@ -1031,19 +994,603 @@
         {
           "label": "USD/CNY 환율",
           "ticker": "CNY=X",
-          "value": 6.6942,
+          "value": 6.6793,
           "format": "price_number"
         },
         {
           "label": "항셍지수 1일 변동",
           "ticker": "^HSI",
-          "value": 2.6668817536557357,
+          "value": 2.1724706051821334,
           "format": "change_pct"
         },
         {
           "label": "BABA 매출 성장 YoY",
           "ticker": "BABA",
           "value": 0.096,
+          "format": "financial_pct",
+          "period": "TTM"
+        }
+      ]
+    },
+    {
+      "id": "quantum",
+      "name": "양자컴퓨팅",
+      "description": "양자 우위 달성 기대감과 정부·빅테크 투자 확대. 소형 순수 플레이 종목 중심의 투기적 테마.",
+      "tickers": [
+        "IONQ",
+        "RGTI",
+        "QBTS",
+        "QUBT"
+      ],
+      "newsScore": 5,
+      "volumeScore": 83.3,
+      "priceScore": 33.3,
+      "totalScore": 39.5,
+      "prevTotalScore": 2,
+      "scoreDelta": 37.5,
+      "deltaDirection": "▲",
+      "tickerData": [
+        {
+          "ticker": "IONQ",
+          "price": 31.21,
+          "change1d": -4.556574923547406,
+          "change5d": 4.137470135228285,
+          "volume": 20621417,
+          "avgVolume20d": 27269600,
+          "relativeVolume": 0.7562053348783994,
+          "marketCap": 14446542848,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "RGTI",
+          "price": 10.66,
+          "change1d": -6.40913081650571,
+          "change5d": 2.303260742427213,
+          "volume": 15515888,
+          "avgVolume20d": 21327070,
+          "relativeVolume": 0.727520845573255,
+          "marketCap": 3654066688,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "QBTS",
+          "price": 8.965,
+          "change1d": -4.4243070362473444,
+          "change5d": 3.1645636994663704,
+          "volume": 12950303,
+          "avgVolume20d": 19754640,
+          "relativeVolume": 0.6555575297752831,
+          "marketCap": 3407265024,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "QUBT",
+          "price": 5.505,
+          "change1d": -3.7587412587412565,
+          "change5d": 9.009899139030415,
+          "volume": 6296158,
+          "avgVolume20d": 8264770,
+          "relativeVolume": 0.761806801641183,
+          "marketCap": 1249259392,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        }
+      ],
+      "headlines": [],
+      "customKpis": [
+        {
+          "label": "양자컴퓨팅 ETF (QTUM)",
+          "ticker": "QTUM",
+          "value": 127.92,
+          "format": "price_usd"
+        },
+        {
+          "label": "QTUM 1일 변동",
+          "ticker": "QTUM",
+          "value": -0.16233766233765004,
+          "format": "change_pct"
+        },
+        {
+          "label": "IONQ 매출 성장 YoY",
+          "ticker": "IONQ",
+          "value": 3.36,
+          "format": "financial_pct",
+          "period": "TTM"
+        }
+      ]
+    },
+    {
+      "id": "inflation-rates",
+      "name": "인플레이션/금리",
+      "description": "연준 통화정책, 국채 금리 변동, 은행주 수익성. 금·채권·금융주 복합 내러티브.",
+      "tickers": [
+        "TLT",
+        "GLD",
+        "XLF",
+        "JPM",
+        "KRE"
+      ],
+      "newsScore": 75,
+      "volumeScore": 8.3,
+      "priceScore": 16.7,
+      "totalScore": 37.1,
+      "prevTotalScore": 2,
+      "scoreDelta": 35.1,
+      "deltaDirection": "▲",
+      "tickerData": [
+        {
+          "ticker": "TLT",
+          "price": 79.89,
+          "change1d": 0.012518778167257282,
+          "change5d": -2.1435570958883323,
+          "volume": 23491413,
+          "avgVolume20d": 37969090,
+          "relativeVolume": 0.6186983412033314,
+          "marketCap": 0,
+          "newsCount48h": 9,
+          "newsPrev48h": 8
+        },
+        {
+          "ticker": "GLD",
+          "price": 331.31,
+          "change1d": 0.49441883038097406,
+          "change5d": -1.1280547973999449,
+          "volume": 5162976,
+          "avgVolume20d": 8476630,
+          "relativeVolume": 0.6090835626894179,
+          "marketCap": 0,
+          "newsCount48h": 14,
+          "newsPrev48h": 24
+        },
+        {
+          "ticker": "XLF",
+          "price": 55.52,
+          "change1d": 0.48868778280543557,
+          "change5d": 4.419790050304932,
+          "volume": 21411030,
+          "avgVolume20d": 47726680,
+          "relativeVolume": 0.4486176285465488,
+          "marketCap": 0,
+          "newsCount48h": 12,
+          "newsPrev48h": 13
+        },
+        {
+          "ticker": "JPM",
+          "price": 308.99,
+          "change1d": 0.48455284552845823,
+          "change5d": 5.814862470768924,
+          "volume": 6699495,
+          "avgVolume20d": 10822610,
+          "relativeVolume": 0.6190276652304758,
+          "marketCap": 820556791808,
+          "newsCount48h": 44,
+          "newsPrev48h": 62
+        },
+        {
+          "ticker": "KRE",
+          "price": 61.01,
+          "change1d": 0.6599571027883164,
+          "change5d": 0.7763419208758454,
+          "volume": 9044351,
+          "avgVolume20d": 29398030,
+          "relativeVolume": 0.3076516011447026,
+          "marketCap": 0,
+          "newsCount48h": 3,
+          "newsPrev48h": 3
+        }
+      ],
+      "headlines": [],
+      "customKpis": [
+        {
+          "label": "미국 10Y 국채금리",
+          "ticker": "^TNX",
+          "value": 5.028,
+          "format": "price_rate"
+        },
+        {
+          "label": "미국 3M 국채금리",
+          "ticker": "^IRX",
+          "value": 4.335,
+          "format": "price_rate"
+        },
+        {
+          "label": "금 현물가 ($/oz)",
+          "ticker": "GC=F",
+          "value": 3667.4,
+          "format": "price_usd"
+        }
+      ]
+    },
+    {
+      "id": "power-datacenter",
+      "name": "전력/데이터센터",
+      "description": "AI 데이터센터의 폭발적 전력 소비 증가. 전력망 인프라, 변압기, IPP(독립발전사업자) 수혜.",
+      "tickers": [
+        "GEV",
+        "ETN",
+        "PWR",
+        "NRG",
+        "TLN"
+      ],
+      "newsScore": 5,
+      "volumeScore": 58.3,
+      "priceScore": 50,
+      "totalScore": 34.9,
+      "prevTotalScore": 2,
+      "scoreDelta": 32.9,
+      "deltaDirection": "▲",
+      "tickerData": [
+        {
+          "ticker": "GEV",
+          "price": 814.77,
+          "change1d": 1.9481981981981902,
+          "change5d": 6.218469207709461,
+          "volume": 1571516,
+          "avgVolume20d": 3543870,
+          "relativeVolume": 0.44344628894400756,
+          "marketCap": 215650942976,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "ETN",
+          "price": 335.89,
+          "change1d": 1.9578678970373933,
+          "change5d": 6.550572596677723,
+          "volume": 1718792,
+          "avgVolume20d": 3120940,
+          "relativeVolume": 0.5507289470480048,
+          "marketCap": 130493267968,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "PWR",
+          "price": 664.85,
+          "change1d": 1.156333206542415,
+          "change5d": 9.709404939213615,
+          "volume": 1014104,
+          "avgVolume20d": 1450470,
+          "relativeVolume": 0.6991554461657256,
+          "marketCap": 100177698816,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "NRG",
+          "price": 108.79,
+          "change1d": 0.8996475607494093,
+          "change5d": 4.807319573277245,
+          "volume": 1709064,
+          "avgVolume20d": 4089000,
+          "relativeVolume": 0.41796625091709466,
+          "marketCap": 22848215040,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "TLN",
+          "price": 437.54,
+          "change1d": 3.807919523594869,
+          "change5d": 16.584072149314146,
+          "volume": 901331,
+          "avgVolume20d": 1018250,
+          "relativeVolume": 0.8851765283574761,
+          "marketCap": 19035314176,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        }
+      ],
+      "headlines": [],
+      "customKpis": [
+        {
+          "label": "천연가스 현재가 ($/MMBtu)",
+          "ticker": "NG=F",
+          "value": 3.09,
+          "format": "price_usd"
+        },
+        {
+          "label": "천연가스 1일 변동",
+          "ticker": "NG=F",
+          "value": -2.8607356177302794,
+          "format": "change_pct"
+        },
+        {
+          "label": "GEV 매출 성장 YoY",
+          "ticker": "GEV",
+          "value": 0.268,
+          "format": "financial_pct",
+          "period": "TTM"
+        }
+      ]
+    },
+    {
+      "id": "semicap",
+      "name": "반도체 장비",
+      "description": "첨단 노드 팹 투자 싸이클. EUV 리소그래피, 식각·증착 장비. 온쇼어링 및 중국 수출 규제 영향.",
+      "tickers": [
+        "ASML",
+        "AMAT",
+        "LRCX",
+        "KLAC"
+      ],
+      "newsScore": 5,
+      "volumeScore": 50,
+      "priceScore": 8.3,
+      "totalScore": 21.6,
+      "prevTotalScore": 2,
+      "scoreDelta": 19.6,
+      "deltaDirection": "▲",
+      "tickerData": [
+        {
+          "ticker": "ASML",
+          "price": 1365.01,
+          "change1d": 1.1118518518518512,
+          "change5d": 2.6740217737024623,
+          "volume": 1059264,
+          "avgVolume20d": 1749530,
+          "relativeVolume": 0.6054563225552005,
+          "marketCap": 526099054592,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "AMAT",
+          "price": 302.12,
+          "change1d": 0.7251329410391943,
+          "change5d": -0.9117739701368126,
+          "volume": 5452547,
+          "avgVolume20d": 8165620,
+          "relativeVolume": 0.6677443966287924,
+          "marketCap": 237806977024,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "LRCX",
+          "price": 181.28,
+          "change1d": 0.6663705019991051,
+          "change5d": -1.9419031928977752,
+          "volume": 8880971,
+          "avgVolume20d": 13883100,
+          "relativeVolume": 0.639696537516837,
+          "marketCap": 226449702912,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "KLAC",
+          "price": 140.57,
+          "change1d": 1.571588568951178,
+          "change5d": -0.24128616070858128,
+          "volume": 5580079,
+          "avgVolume20d": 12015420,
+          "relativeVolume": 0.4644098167188496,
+          "marketCap": 183157440512,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        }
+      ],
+      "headlines": [],
+      "customKpis": [
+        {
+          "label": "ASML 매출 성장 YoY",
+          "ticker": "ASML",
+          "value": 0.552,
+          "format": "financial_pct",
+          "period": "TTM"
+        },
+        {
+          "label": "ASML 영업이익률",
+          "ticker": "ASML",
+          "value": 0.38551998,
+          "format": "financial_pct",
+          "period": "TTM"
+        },
+        {
+          "label": "AMAT 매출 성장 YoY",
+          "ticker": "AMAT",
+          "value": 0.531,
+          "format": "financial_pct",
+          "period": "TTM"
+        }
+      ]
+    },
+    {
+      "id": "cybersecurity",
+      "name": "사이버보안",
+      "description": "AI 기반 위협 증가로 보안 지출 확대. 제로트러스트, SASE, 클라우드 네이티브 보안 플랫폼.",
+      "tickers": [
+        "CRWD",
+        "PANW",
+        "ZS",
+        "FTNT",
+        "S"
+      ],
+      "newsScore": 5,
+      "volumeScore": 0,
+      "priceScore": 75,
+      "totalScore": 20.8,
+      "prevTotalScore": 2,
+      "scoreDelta": 18.8,
+      "deltaDirection": "▲",
+      "tickerData": [
+        {
+          "ticker": "CRWD",
+          "price": 257.07,
+          "change1d": 1.424287856071958,
+          "change5d": 9.33100922289396,
+          "volume": 5521997,
+          "avgVolume20d": 10546690,
+          "relativeVolume": 0.52357630687922,
+          "marketCap": 264935456768,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "PANW",
+          "price": 496.6,
+          "change1d": 0.7547476059081374,
+          "change5d": 9.078133434488826,
+          "volume": 3852826,
+          "avgVolume20d": 7734030,
+          "relativeVolume": 0.498165380791127,
+          "marketCap": 407708598272,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "ZS",
+          "price": 287.24,
+          "change1d": 1.5915682252245877,
+          "change5d": 9.570855205817,
+          "volume": 836369,
+          "avgVolume20d": 1912230,
+          "relativeVolume": 0.4373788717884355,
+          "marketCap": 47144329216,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "FTNT",
+          "price": 199.41,
+          "change1d": 1.3622731662684933,
+          "change5d": 14.51788782542677,
+          "volume": 3416796,
+          "avgVolume20d": 6841780,
+          "relativeVolume": 0.49940161770767255,
+          "marketCap": 146508480512,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "S",
+          "price": 34.32,
+          "change1d": 0.8818342151675401,
+          "change5d": 7.755099792060076,
+          "volume": 5061185,
+          "avgVolume20d": 11012740,
+          "relativeVolume": 0.4595754553362742,
+          "marketCap": 11906178048,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        }
+      ],
+      "headlines": [],
+      "customKpis": [
+        {
+          "label": "CRWD 매출 성장 YoY",
+          "ticker": "CRWD",
+          "value": 0.283,
+          "format": "financial_pct",
+          "period": "TTM"
+        },
+        {
+          "label": "CRWD 영업이익률",
+          "ticker": "CRWD",
+          "value": -0.012560001,
+          "format": "financial_pct",
+          "period": "TTM"
+        },
+        {
+          "label": "PANW 매출 성장 YoY",
+          "ticker": "PANW",
+          "value": 0.392,
+          "format": "financial_pct",
+          "period": "TTM"
+        }
+      ]
+    },
+    {
+      "id": "glp1",
+      "name": "비만치료제 (GLP-1)",
+      "description": "세마글루타이드·티르제파타이드 등 GLP-1 계열 비만·당뇨 치료제 시장 급성장. 차세대 파이프라인 경쟁.",
+      "tickers": [
+        "LLY",
+        "NVO",
+        "VKTX",
+        "AMGN"
+      ],
+      "newsScore": 5,
+      "volumeScore": 25,
+      "priceScore": 0,
+      "totalScore": 10.8,
+      "prevTotalScore": 2,
+      "scoreDelta": 8.8,
+      "deltaDirection": "▲",
+      "tickerData": [
+        {
+          "ticker": "LLY",
+          "price": 1329.23,
+          "change1d": 0.5681990134067723,
+          "change5d": -0.14123587859015027,
+          "volume": 1769431,
+          "avgVolume20d": 3112910,
+          "relativeVolume": 0.5684170117350004,
+          "marketCap": 1184004964352,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "NVO",
+          "price": 39.28,
+          "change1d": 1.3154500902759814,
+          "change5d": -0.8331275586207535,
+          "volume": 6908529,
+          "avgVolume20d": 12340680,
+          "relativeVolume": 0.5598175303143749,
+          "marketCap": 172947750912,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "VKTX",
+          "price": 28.13,
+          "change1d": 0.7882479398065169,
+          "change5d": -28.148153092223687,
+          "volume": 3653354,
+          "avgVolume20d": 8546710,
+          "relativeVolume": 0.42745734908520355,
+          "marketCap": 3587199232,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        },
+        {
+          "ticker": "AMGN",
+          "price": 473.88,
+          "change1d": 1.4819256467363406,
+          "change5d": 1.4927932933617616,
+          "volume": 1781837,
+          "avgVolume20d": 3174760,
+          "relativeVolume": 0.5612509292040974,
+          "marketCap": 256327139328,
+          "newsCount48h": 0,
+          "newsPrev48h": 0
+        }
+      ],
+      "headlines": [],
+      "customKpis": [
+        {
+          "label": "LLY 분기 매출 (SEC)",
+          "ticker": "LLY",
+          "value": 24397000000,
+          "format": "price_billions",
+          "period": "2026 Q3"
+        },
+        {
+          "label": "LLY 매출 성장 YoY",
+          "ticker": "LLY",
+          "value": 0.386,
+          "format": "financial_pct",
+          "period": "TTM"
+        },
+        {
+          "label": "NVO 매출 성장 YoY",
+          "ticker": "NVO",
+          "value": 0.056,
           "format": "financial_pct",
           "period": "TTM"
         }
